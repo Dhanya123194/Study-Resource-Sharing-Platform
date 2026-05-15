@@ -1,0 +1,22 @@
+:root {
+  --primary: #e04911;
+  --primary-dark: #bd721d;
+  --bg: #ecdddd;
+}
+body { background: var(--bg); font-family: 'Segoe UI', system-ui, sans-serif; }
+.navbar-brand { font-weight: 700; letter-spacing: .3px; }
+.hero {
+  background: linear-gradient(135deg, #b1d37a 0%, hsl(128, 87%, 15%) 100%);
+  color: rgb(216, 149, 149); padding: 4rem 1rem; border-radius: 0 0 24px 24px;
+}
+.hero h1 { font-weight: 700; font-size: 2.6rem; }
+.card-resource { transition: transform .15s, box-shadow .15s; border: none; box-shadow: 0 2px 12px rgba(0,0,0,.05); }
+.card-resource:hover { transform: translateY(-3px); box-shadow: 0 6px 24px rgba(79,70,229,.15); }
+.subject-pill { background: #5f5688; color: #d186ac; padding: 3px 10px; border-radius: 999px; font-size: .8rem; font-weight: 600; }
+.type-badge-file { background:#8ab0e2; color:#9c748f; }
+.type-badge-link { background:#17d158; color:#166534; }
+.type-badge-note { background:#6d590c; color:#92400e; }
+.btn-primary { background: var(--primary); border-color: var(--primary); }
+.btn-primary:hover { background: var(--primary-dark); border-color: var(--primary-dark); }
+.auth-card { max-width: 420px; margin: 3rem auto; padding: 2rem; border-radius: 16px; background: white; box-shadow: 0 4px 24px rgba(0,0,0,.06); }
+.empty { text-align:center; padding: 3rem; color:#676d79; }
